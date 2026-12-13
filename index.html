@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Closeby — just your people</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Closeby home">
+        <span class="brand-mark" aria-hidden="true">c</span>
+        <span>closeby<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="sidebar-label">YOUR SPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" type="button" data-view="chats">
+          <span class="nav-icon" aria-hidden="true">▤</span> Chats
+        </button>
+        <button class="nav-link" type="button" data-view="stories">
+          <span class="nav-icon" aria-hidden="true">◉</span> Stories
+        </button>
+        <button class="nav-link" type="button" data-view="snaps">
+          <span class="nav-icon" aria-hidden="true">▧</span> Snaps
+        </button>
+        <button class="nav-link" type="button" data-view="friends">
+          <span class="nav-icon" aria-hidden="true">♧</span> Friends
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-note">
+          <span class="privacy-lock" aria-hidden="true">♡</span>
+          <div><strong>Your little circle</strong><span>Just you and your people</span></div>
+        </div>
+        <button class="profile-button" type="button" aria-label="Your profile">
+          <span class="avatar avatar-you">Y</span>
+          <span class="profile-copy"><strong id="profile-name">You</strong><span id="profile-subtitle">Your profile</span></span>
+          <span class="profile-menu" aria-hidden="true">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">c</span> closeby<span class="brand-period">.</span></div>
+        <div class="demo-pill" id="connection-status"><span></span> CONNECTING</div>
+        <button class="invite-button" id="invite-button" type="button" data-action="invite" hidden><span aria-hidden="true">＋</span> Invite friends</button>
+        <button class="invite-button" id="sign-out-button" type="button" data-action="sign-out" hidden>Sign out</button>
+      </header>
+      <section id="view-root" class="view-root" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Main navigation">
+    <button class="active" type="button" data-view="chats"><span aria-hidden="true">▤</span>Chats</button>
+    <button type="button" data-view="stories"><span aria-hidden="true">◉</span>Stories</button>
+    <button type="button" data-view="snaps"><span aria-hidden="true">▧</span>Snaps</button>
+    <button type="button" data-view="friends"><span aria-hidden="true">♧</span>Friends</button>
+  </nav>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
